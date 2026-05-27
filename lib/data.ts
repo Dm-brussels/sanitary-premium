@@ -1,10 +1,13 @@
+const WHATSAPP_MESSAGE =
+  "Bonjour Sanitary Comfort, je vous contacte depuis votre site pour une demande de devis / intervention. Merci !";
+
 export const BRAND = {
   name: "Sanitary Comfort",
   shortName: "Sanitary",
   tagline: "Plomberie · Chauffage · Sanitaire",
-  phone: "+32 493 45 20 72",
+  phone: "0493 45 20 72",
   phoneRaw: "+32493452072",
-  whatsapp: "https://wa.me/32493452072",
+  whatsapp: `https://wa.me/32493452072?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`,
   email: "contact@sanitarycomfort.be",
   instagram: "https://instagram.com/sanitary.comfort",
   address: "Bruxelles · Brabant · Hainaut",

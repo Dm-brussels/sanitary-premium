@@ -70,7 +70,7 @@ export function Header() {
             <button
               type="button"
               onClick={openQuote}
-              className="inline-flex items-center gap-2 rounded-full bg-[color:var(--color-ink)] text-[color:var(--color-paper)] px-4 lg:px-5 py-2.5 text-sm font-medium hover:bg-[color:var(--color-accent)] transition-colors"
+              className="hidden lg:inline-flex items-center gap-2 rounded-full bg-[color:var(--color-ink)] text-[color:var(--color-paper)] px-4 lg:px-5 py-2.5 text-sm font-medium hover:bg-[color:var(--color-accent)] transition-colors"
             >
               <span>Devis gratuit</span>
               <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-full bg-[color:var(--color-accent-glow)]" />
